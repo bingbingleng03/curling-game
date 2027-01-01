@@ -1,0 +1,1 @@
+{"description":"A complete single-file curling game in TypeScript: aim, spin, power, sweeping, scoring, and an AI opponent.","license":"MIT","main":"main.js","name":"curling-clash","scripts":{"build":"tsc main.ts --target ES2020 --module ESNext --outDir ."},"type":"module","version":"1.0.0"}
