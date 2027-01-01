@@ -1,8 +1,16 @@
-# 🥌 Curling Clash
+# 🥌 Curling Clash — Sweep. Smash. Steal the Button.
 
-A complete, single-file curling game in TypeScript. You (red) play a
-three-end match against an AI skip (yellow) that draws to the house and
-throws takeouts at your shot stone.
+A full curling match in your browser: you 🔴 vs. Skipper 🤖, an AI skip
+that reads the house — it **draws, guards, freezes, and takes out** your
+shot stone, compensates for its own curl, and gets *more accurate when
+it's behind in the final end*. Real hammer rules, sudden-death tiebreak,
+3 ends (or a 90-second quick clash), 4 stones each.
+
+**Fun in 10 seconds:** a live trajectory preview shows exactly where your
+stone will curl and stop · the power bar is zoned GUARD / DRAW / TAKEOUT
+with a TEE sweet-spot marker · sweep mid-slide to rescue a dying stone ·
+granite clacks, sweep noise and fanfares are synthesized live with
+WebAudio — **zero assets, one TypeScript file, touch-friendly.**
 
 ## Play
 
@@ -25,9 +33,9 @@ npx tsc main.ts --target ES2020 --module ESNext --outDir .
 
 | Action | Control |
 | --- | --- |
-| Aim | Mouse (dotted guide previews the curl) |
+| Aim | Mouse / touch (dotted guide previews the exact curl & stop point) |
 | Spin | `A` / `D` or the spin buttons (−1 … +1) |
-| Charge power | Hold mouse button or `Space` (white tick = tee weight) |
+| Charge power | Hold mouse/touch or `Space` — GUARD / DRAW / TAKEOUT zones, yellow tick = tee weight |
 | Throw | Release |
 | Sweep | Hold `S` (or the sweep button) while your stone slides — less friction, straighter line |
 | Restart | `R` |
