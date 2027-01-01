@@ -205,7 +205,7 @@ class Game {
                 ".cc-btn:active{transform:scale(.96)}";
         root.appendChild(style);
         const title = document.createElement("h1");
-        title.textContent = "🥌 Curling Clash";
+        title.textContent = "🥌 Curling Clash — Sweep. Smash. Steal the Button.";
         title.style.cssText = "margin:0;font-size:32px;letter-spacing:.5px;text-shadow:0 3px 14px rgba(0,0,0,.5)";
         root.appendChild(title);
         this.hud = document.createElement("div");
@@ -227,7 +227,8 @@ class Game {
         wrap.appendChild(this.overlay);
         const floatSweep = document.createElement("button");
         floatSweep.textContent = "🧹";
-        floatSweep.title = "Hold to sweep";
+        floatSweep.title = "Hold to sweep (or hold S)";
+        floatSweep.setAttribute("aria-label", "Hold to sweep");
         floatSweep.style.cssText =
             "position:absolute;right:14px;bottom:14px;width:76px;height:76px;border-radius:50%;" +
                 "font-size:34px;background:rgba(20,80,140,.88);color:#fff;border:2px solid #7cc0f5;" +
