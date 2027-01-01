@@ -8,6 +8,10 @@
  *
  * Build:  npx tsc main.ts --target ES2020 --module ESNext --outDir .
  * Play:   open index.html (loads the compiled main.js)
+ *
+ * Revision note: hammer rule, live projected score, and sweep friction
+ * were tuned after playtesting so late-end comebacks stay possible
+ * without making the final stone an automatic win.
  */
 
 type Team = "red" | "yellow";
@@ -39,7 +43,9 @@ const MAX_THROW = 560;
 /** Power 0..1 maps linearly to stopping distance (px), so the tee sits
  *  near 50% charge and release timing is forgiving. */
 export function powerToSpeed(power: number): number {
-  return Math.sqrt(2 * FRICTION * (300 + power * 950));
+  // Clamp so stray touch/charge values can never produce NaN speeds.
+  const p = Math.min(1, Math.max(0, power));
+  return Math.sqrt(2 * FRICTION * (300 + p * 950));
 }
 export function speedToPower(speed: number): number {
   return (speed * speed / (2 * FRICTION) - 300) / 950;
